@@ -1,0 +1,24 @@
+[theme]
+# 基础主题（可选 "light" 或 "dark"）
+base="light"
+# 主色调
+primaryColor="#2563EB"
+# 背景色
+backgroundColor="#FFFFFF"
+# 次要背景色
+secondaryBackgroundColor="#F1F5F9"
+# 文字颜色
+textColor="#1E293B"
+# 字体
+font="sans serif"
+
+[browser]
+gatherUsageStats=false
+
+[server]
+# 自动重载
+runOnSave=true
+# 文件监听器类型（Windows 兼容）
+fileWatcherType="poll"
+# 启用静态文件服务（echarts JS 等本地资源）
+enableStaticServing=true
